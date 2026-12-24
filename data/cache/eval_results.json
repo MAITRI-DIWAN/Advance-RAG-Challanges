@@ -1,0 +1,453 @@
+{
+ "gep-1": {
+  "question": "What is the growth outlook for South Asia?",
+  "uc": 2,
+  "naive": {
+   "answer": "The growth outlook for South Asia is projected as follows (real GDP growth at market prices in percent): 6.6 % in 2023, 6.8 % in 2024, 7.0 % in 2025 e, 6.3 % in 2026 f, and 6.9 % in 2027 f [p. 189].",
+   "sources": [
+    {
+     "page": 98,
+     "pages": "98",
+     "label": "p.98 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "CHAPTER 2 \nGLOBAL ECONOMIC PROSPECTS | JUNE 2026 \n76 \nTABLE 2.10 South Asia economy forecasts \n(Real GDP growth at market prices in percent, unless indicated otherwise) \n \nPercentage-point differences  \nfrom January 2026 projections \n \n2023 \n2024 \n2025e \n2026f \n2027f \n \n2026f \n2027f \nCalendar-year basis \n  \n  \n  \n  \n  \n \n  \n  \nMaldives \n4.9 \n3.5 \n5.7 \n0.7 \n7.2 \n \n-3.2 \n3.2 \nSri Lanka \n-2.0 \n5.0 \n5.0 \n3.6 \n3.8 \n \n0.1 \n0.7 \nFiscal-year basis 1 \n2023/24 \n2024/25 \n2025/26e \n2026/27f \n2027/28f \n \n202",
+     "meta": {
+      "page": 98,
+      "pages": "98",
+      "chunk_id": "naive2-824"
+     }
+    },
+    {
+     "page": 83,
+     "pages": "83",
+     "label": "p.83 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "CHAPTER 2 \nGLOBAL ECONOMIC PROSPECTS | JUNE 2026 \n61 \nTABLE 2.2 East Asia and Pacific economy forecasts 1 \n \n \n(Real GDP growth at market prices in percent, unless indicated otherwise) \n \nPercentage-point differences  \nfrom January 2026 \nprojections \n \n2023 \n2024 \n2025e \n2026f \n2027f \n \n2026f \n2027f \nCambodia \n5.0 \n6.0 \n5.3 \n3.9 \n4.9 \n \n-0.4 \n-0.2 \nChina \n5.4 \n5.0 \n5.0 \n4.2 \n4.3 \n \n-0.2 \n0.1 \nFiji \n9.4 \n3.5 \n3.2 \n2.7 \n3.2 \n \n-0.3 \n0.1 \nIndonesia \n5.0 \n5.0 \n5.1 \n5.0 \n5.2 \n \n0.0 \n0.0 \nKiribati \n3.",
+     "meta": {
+      "pages": "83",
+      "chunk_id": "naive2-687",
+      "page": 83
+     }
+    },
+    {
+     "page": 98,
+     "pages": "98",
+     "label": "p.98 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "outh Asia forecast summary \n \n(Real GDP growth at market prices in percent, unless indicated otherwise) \nPercentage-point \ndifferences from January \n2026 projections \n \n2023 \n2024 \n2025e \n2026f \n2027f \n2028f \n \n2026f \n2027f \nEMDE SAR, GDP 1 \n6.6 \n6.8 \n7.0 \n6.3 \n6.9 \n7.1 \n \n0.1 \n0.4 \nGDP per capita (U.S. dollars) \n5.6 \n5.8 \n6.1 \n5.3 \n6.0 \n6.2 \n \n0.1 \n0.4 \n(Average including economies that report expenditure components in national accounts) 2  \nEMDE SAR, GDP 2 \n6.6 \n6.8 \n7.0 \n6.3 \n6.9 \n7.1 \n \n0.1",
+     "meta": {
+      "chunk_id": "naive2-827",
+      "page": 98,
+      "pages": "98"
+     }
+    },
+    {
+     "page": 189,
+     "pages": "189",
+     "label": "p.189 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "STATISTICAL APPENDIX \nGLOBAL ECONOMIC PROSPECTS | JUNE 2026 \n167 \n \n \n \n \n \nAnnual estimates and forecasts 1  \n(Percent change) \n \nQuarterly estimates 2  \n(Percent change, year-on-year) \n \n \n \n \n    \n  \n2023 \n2024 \n2025e \n2026f \n2027f \n  \n24Q4 \n25Q1 \n25Q2 \n25Q3 \n25Q4 \n26Q1e \nSouth Asia \n6.6 \n6.8 \n7.0 \n6.3 \n6.9 \n \n6.9 \n6.7 \n6.3 \n7.8 \n7.4 \n.. \n \nBangladesh 3 \n5.8 \n4.2 \n3.5 \n3.8 \n4.6 \n \n3.5 \n4.5 \n2.1 \n5.0 \n3.0 \n.. \n \nBhutan 3 \n4.9 \n6.1 \n8.1 \n7.1 \n6.4 \n \n9.1 \n7.8 \n9.2 \n6.5 \n8.8 \n.. \n \nIndia 3 \n7.2",
+     "meta": {
+      "pages": "189",
+      "chunk_id": "naive2-1631",
+      "page": 189
+     }
+    }
+   ],
+   "route": {},
+   "seconds": 16.5,
+   "pass": true,
+   "notes": [],
+   "retrieval_ok": null,
+   "retrieval_note": ""
+  },
+  "smart": {
+   "answer": "Growth in South Asia is projected to be 6.3 percent in 2026, then rise to an average of about 7 percent per year in 2027–28 [p. 96‑98, Source 3].",
+   "sources": [
+    {
+     "page": 98,
+     "pages": "98",
+     "label": "Chapter 2: Regional Outlooks > South Asia > TABLE 2.9 South Asia forecast summary | pp.98",
+     "kind": "table",
+     "bbox": "",
+     "text": "TABLE 2.9 South Asia forecast summary\nColumns: 2023 | 2024 | 2025e | 2026f | 2027f | 2028f | revision 2026f | revision 2027f\n76 | CHAPTER 2 | GLOBAL ECONOMIC PROSPECTS | JUNE 2026\nTABLE 2.9 South Asia forecast summary | Percentage-point\n(Real GDP growth at market prices in percent, unless indicated otherwise) | 2026 projections\n2023 | 2024 | 2025e | 2026f | 2027f | 2028f | 2026f | 2027f\nEMDE SAR, GDP 1 | 6.6 | 6.8 | 7.0 | 6.3 | 6.9 | 7.1 | 0.1 | 0.4\nGDP per capita (U.S. dollars) | 5.6 | 5.8 | 6.1 | 5.3 | 6.0 | 6.2 | 0.1 | 0.4\nEMDE SAR, GDP 2 | 6.6 | 6.8 | 7.0 | 6.3 | 6.9 | 7.1 | 0.1 | 0.4\nPrivate consumption | 5.6 | 5.7 | 7.1 | 7.0 | 7.1 | 7.0 | -0.1 | 0.1\nPublic consumption | 2.0 | 4.9 | 5.6 | 6.4 | 7.3 | 7.1 | 1.1 | -0.1\nFixed investment | 6.6 | 6.1 | 6.9 | 6.5 | 6.6 | 6.8 | -0.1 | -0.2\nExports, GNFS | 2.2 | 4.2 | 6.2 | 5.9 | 6.9 | 7.5 | 1.2 | 1.5\nImports, GNFS | -0.8 | 3.5 | 6.2 | 6.8 | 7.0 | 6.9 | -0.8 | -0.5\nNet exports, contribution to growth | 0.7 | 0.0 | -0.3 | -0.5 | -0.3 | -0.2 | 0.5 | 0.6\nSAR excluding India | 3.7 | 4.1 | 3.9 | 4.0 | 4.8 | 5.2 | -1.0 | -0.8\nExcluding Bangladesh | -0.3 | 4.7 | 4.6 | 3.4 | 4.2 | 4.2 | -0.2 | 0.6\n1. GDP and expenditure components are measured in average 2010–19 prices and market exchange rates. Aggregates are presented in calendar-year terms.\nTABLE 2.10 South Asia economy forecasts\n(Real GDP growth at market prices in percent, unless indicated otherwise) | from January 2026 projections\n2023 | 2024 | 2025e | 2026f | 2027f | 2028f | 2026f | 2027f\nMaldives | 4.9 | 3.5 | 5.7 | 0.7 | 7.2 | 4.0 | -3.2 | 3.2\nSri Lanka | -2.0 | 5.0 | 5.0 | 3.6 | 3.8 | 3.9 | 0.1 | 0.7\nFiscal-year basis 1 | 2023/24 | 2024/25 | 2025/26e | 2026/27f | 2027/28f | 2028/29f | 2026/27f | 2027/28f\nIndia | 7.2 | 7.1 | 7.7 | 6.6 | 7.2 | 7.0 | 0.1 | 0.6\n2022/23 | 2023/24 | 2024/25 | 2025/26e | 2026/27f | 2027/28f | 2025/26e | 2026/27f\nBangladesh | 5.8 | 4.2 | 3.5 | 3.8 | 4.6 | 5.5 | -0.8 | -1.5\nBhutan | 4.9 | 6.1 | 8.1 | 7.1 | 6.4 | 6.8 | -0.2 | 0.3\nNepal | 2.0 | 3.7 | 4.6 | 2.3 | 4.2 | 4.6 | 0.2 | -0.5\n1. Fiscal year runs from April 1 to March 31 in India; from July 1 to June 30 in Bangladesh and Bhutan; and from July 16 to July 15 in Nepal.",
+     "meta": {
+      "chapter": 2,
+      "chapter_title": "Regional Outlooks",
+      "h1": "South Asia",
+      "h1_key": "south asia",
+      "h2": "TABLE 2.9 South Asia forecast summary",
+      "box": "",
+      "box_id": "",
+      "region": "South Asia",
+      "kind": "table",
+      "section_path": "Chapter 2: Regional Outlooks > South Asia > TABLE 2.9 South Asia forecast summary",
+      "page": 98,
+      "pages": "98",
+      "chunk_id": "gep-p148"
+     }
+    },
+    {
+     "page": 96,
+     "pages": "96-98",
+     "label": "Chapter 2: Regional Outlooks > South Asia | pp.96-98",
+     "kind": "text",
+     "bbox": "",
+     "text": "B. Current account balances A. Primary fiscal balances\nTABLE 2.10 South Asia economy forecasts\n(Real GDP growth at market prices in percent, unless indicated otherwise)\nPercentage-point differences from January 2026 projections\nCalendar-year basis Maldives 4.9 3.5 5.7 0.7 7.2 -3.2 3.2 Sri Lanka -2.0 5.0 5.0 3.6 3.8 0.1 0.7\nSource: World Bank. Note: e = estimate; f = forecast. World Bank forecasts are frequently updated based on new information and changing global circumstances. Consequently, projections presented here may differ from those in other World Bank documents, even if basic assessments of countries’ prospects do not significantly differ at any given moment in time. 1. Fiscal year runs from April 1 to March 31 in India; from July 1 to June 30 in Bangladesh and Bhutan; and from July 16 to July 15 in Nepal.\nTABLE 2.9 South Asia forecast summary\n(Real GDP growth at market prices in percent, unless indicated otherwise)\nPercentage-point differences from January\nGDP per capita (U.S. dollars) 5.6 5.8 6.1 5.3 6.0 6.2 0.1 0.4\n(Average including economies that report expenditure components in national accounts) 2\nNet exports, contribution to growth 0.7 0.0 -0.3 -0.5 -0.3 -0.2 0.5 0.6\nExcluding Bangladesh -0.3 4.7 4.6 3.4 4.2 4.2 -0.2 0.6\nSource: World Bank. Note: e = estimate; f = forecast. EMDE = emerging market and developing economy; GNFS = goods and non-factor services; SAR = South Asia. World Bank forecasts are frequently updated based on new information and changing global circumstances. Consequently, projections presented here may differ from those in other World Bank documents, even if basic assessments of countries’ prospects do not differ at any given moment in time. 1. GDP and expenditure components are measured in average 2010–19 prices and market exchange rates. Aggregates are presented in calendar-year terms. 2. Aggregate excludes Maldives.",
+     "meta": {
+      "chapter": 2,
+      "chapter_title": "Regional Outlooks",
+      "h1": "South Asia",
+      "h1_key": "south asia",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "South Asia",
+      "kind": "text",
+      "section_path": "Chapter 2: Regional Outlooks > South Asia",
+      "page": 96,
+      "pages": "96-98",
+      "chunk_id": "gep-p147"
+     }
+    },
+    {
+     "page": 96,
+     "pages": "96-98",
+     "label": "Chapter 2: Regional Outlooks > South Asia | pp.96-98",
+     "kind": "text",
+     "bbox": "",
+     "text": "Recent developments\nThe disruptions to commodity markets and international trade resulting from the conflict in the Middle East have led to shortages of energy and agricultural products and put upward pressure on energy and food prices in SAR. Inflation has still generally remained within or below central banks’ target ranges. In Bangladesh, however, inflation has stayed elevated, alongside tight monetary policy. In addition, monetary policy in Sri Lanka was tightened at the end of May to tame inflationary pressures.\nAlthough financial conditions in the region eased somewhat following the de-escalation in hostilities, they remain tighter than before the conflict in several countries, with some currencies under pressure. Receipts of remittances have declined in many countries, particularly from GCC countries, and disruptions to tourism have also worsened fiscal and external imbalances, including in Maldives.\nDespite heightened uncertainty related to the conflict, economic activity in India remained robust early this year, supported by resilient domestic demand. Private consumption, particularly in rural areas, has been strong, with urban demand recovering. Collections of taxes from domestic sales have also increased steadily. To mitigate the price pressures arising from higher energy costs, as well as shortages of agricultural products, especially fertilizers, several measures have been implemented in India, including a reduction in fuel taxes.\nIn Bangladesh and Nepal, domestic political uncertainties have waned, but private activity has been constrained by increased input costs and weaker investor sentiment. In these economies, the financial sector remains fragile, with subdued credit growth and deteriorating asset quality. In contrast, activity has recovered in Sri Lanka after the disruptions caused in late 2025 by Cyclone Ditwah, alongside a rise in private sector credit. Credit growth has also increased modestly in Bhutan, with enhanced regulatory frameworks and measures to support financial stability.\nOutlook\nGrowth in SAR is expected to soften to 6.3 percent in 2026, mainly reflecting the adverse impact of the conflict in the Middle East, including higher energy prices, reduced supplies of oil and natural gas, and disruptions to remittances and tourism (table 2.9). Nevertheless, the growth forecast has been marginally upgraded since January, primarily because of more robust domestic demand and stronger export growth in several economies than previously expected. Improved access to major trading partners, as well as lower U.S. tariffs, is anticipated to contribute to the stronger export performance (World Bank 2026m). With conflict-related disruptions assumed to wane by the end of the year, growth in SAR is set to pick up to an average rate of 7 percent per year in 2027–28.",
+     "meta": {
+      "chapter": 2,
+      "chapter_title": "Regional Outlooks",
+      "h1": "South Asia",
+      "h1_key": "south asia",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "South Asia",
+      "kind": "text",
+      "section_path": "Chapter 2: Regional Outlooks > South Asia",
+      "page": 96,
+      "pages": "96-98",
+      "chunk_id": "gep-p144"
+     }
+    }
+   ],
+   "route": {
+    "region": "South Asia",
+    "chapter": 2
+   },
+   "seconds": 1.0,
+   "pass": true,
+   "notes": [],
+   "retrieval_ok": true,
+   "retrieval_note": "top sources match {'region': 'South Asia'}"
+  }
+ },
+ "gep-2": {
+  "question": "What does Chapter 3 say about sovereign debt?",
+  "uc": 2,
+  "naive": {
+   "answer": "Chapter 3 explains that rising sovereign debt—particularly when hidden liabilities are uncovered—generally pushes up sovereign bond spreads and market interest rates, increasing debt‑service costs and the risk of distress for EMDEs. It finds a positive association between debt levels and both dollar‑denominated sovereign spreads and domestic‑currency yields, and stresses that improving debt transparency can help minimise borrowing costs. [p. 114] [p. 109] [p. 116]",
+   "sources": [
+    {
+     "page": 114,
+     "pages": "114",
+     "label": "p.114 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "CHAPTER 3 \nGLOBAL ECONOMIC PROSPECTS | JUNE 2026 \n92 \n \n estimated debt was revised upward as a result of \nmore careful auditing or the discovery of previous-\nly hidden liabilities. As described in box 3.1, such \nrevelations have generally been followed by \nincreases in sovereign spreads, reinforcing the view \nthat rising debt tends to be associated with rising \nmarket interest rates. \nNon-linear relationship between debt and \ninterest rates  \nInterest rates partly reflect the perceived likeliho",
+     "meta": {
+      "pages": "114",
+      "page": 114,
+      "chunk_id": "naive2-944"
+     }
+    },
+    {
+     "page": 107,
+     "pages": "107",
+     "label": "p.107 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "CHAPTER 3\nA RISING CHALLENGE\n\t\nSovereign Debt Levels and \nInterest Rates in EMDEs",
+     "meta": {
+      "page": 107,
+      "pages": "107",
+      "chunk_id": "naive2-889"
+     }
+    },
+    {
+     "page": 116,
+     "pages": "116",
+     "label": "p.116 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "seven country \nepisodes and addresses the following questions: \n• \nWhat is the relationship between hidden debt \nrevelations and sovereign borrowing costs?  \n• \nHow can policy makers improve debt transparency \nand minimize debt costs? \nHidden debt revelations: Selected country \nepisodes \nPublic debt transparency plays a critical role in ensuring \neffective risk assessment to support sustainable \nborrowing and lending practices. By the same token, \ndeficiencies in debt transparency frameworks—\npa",
+     "meta": {
+      "chunk_id": "naive2-973",
+      "page": 116,
+      "pages": "116"
+     }
+    },
+    {
+     "page": 109,
+     "pages": "109",
+     "label": "p.109 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "CHAPTER 3 \nGLOBAL ECONOMIC PROSPECTS | JUNE 2026 \n87 \n \n \nRising government debt poses a key challenge for emerging market and developing economies (EMDEs), as it \nleads to higher interest rates, higher debt-service payments, and a greater likelihood of debt distress. This chapter \nexplores the impact of government debt on interest rates. It finds that debt levels are positively associated with \ndollar-denominated sovereign bond spreads and domestic-currency government bond yields. The estimated",
+     "meta": {
+      "page": 109,
+      "chunk_id": "naive2-890",
+      "pages": "109"
+     }
+    }
+   ],
+   "route": {},
+   "seconds": 1.1,
+   "pass": true,
+   "notes": [],
+   "retrieval_ok": null,
+   "retrieval_note": ""
+  },
+  "smart": {
+   "answer": "Chapter 3 explains that aggregate government debt in EMDEs has risen sharply—from less than 40 % of GDP in 2010 to over 70 % today—driving debt‑service costs that climbed from 6 % of revenues in 2010 to an estimated 11 % in 2025 [p. 109‑112]. It notes that higher debt, coupled with rising global interest rates and slower growth, has widened sovereign spreads, especially for low‑ and middle‑income EMDEs, and has doubled the share of countries at high risk of debt distress from 26 % in 2015 to about 50 % in 2026 [p. 109‑112]. The chapter also warns that domestic debt markets can raise borrowing costs for private firms as sovereign yields rise, but that well‑regulated domestic markets can still provide benefits for growth and resilience [p. 127‑129]. Finally, it recommends prioritizing the development of deep domestic bond markets and using tools such as debt‑for‑development swaps and the G20 Common Framework to manage debt sustainability [p. 127‑129].",
+   "sources": [
+    {
+     "page": 109,
+     "pages": "109-112",
+     "label": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Introduction | pp.109-112",
+     "kind": "text",
+     "bbox": "",
+     "text": "The rise in sovereign debt burdens ranks among the most pressing issues faced by governments around the world, especially in emerging market and developing economies (EMDEs). Aggregate government debt in EMDEs has increased from less than 40 percent of GDP in 2010 to over 70 percent, driven by both domestic policy measures and large external shocks (figure 3.1.A). Largely as a result, the cost of servicing government debt has risen, from 6 percent of government revenues in 2010 to an estimated 11 percent in 2025 (figure 3.1.B).\nMounting debt-service payments pose four critical challenges for many EMDEs. First, they may lead to a diversion of government resources from other priority uses such as investment in infrastructure, health and education, and support for social safety nets. This diversion can also weigh on the public investment, services, and reforms needed to raise productivity and support job creation. Second, high debt-service obligations may need to be financed by additional borrowing, causing debt to rise still higher. Third, rising sovereign debt costs increase the economy-wide cost of capital, limiting investment and private-sector growth. And fourth,\nthis vicious cycle of rising debt and debt-service costs ultimately could trigger debt distress, default, and severe economic disruption.\nSeveral developments since the advent of the COVID-19 pandemic have deepened the fiscal challenges facing EMDEs. Following the sharp runup in government debt during the previous decade, large pandemic-triggered fiscal deficits contributed to further increases in debt (Kose et al. 2021; World Bank 2022). Moreover, after a prolonged period of low borrowing costs, global interest rates rose sharply as central banks around the world attempted to suppress increased rates of inflation. And not only was there an associated rise in government borrowing costs, but GDP growth in EMDEs became more subdued than before the pandemic, slowing revenue growth and constraining these countries’ debt-service capacity.\nMore recently, the conflict in the Middle East has disrupted energy markets, contributing to higher energy costs, renewed inflationary pressures, and slower economic growth. These developments may require governments to provide additional support to households, particularly vulnerable populations disproportionately affected by rising food and energy prices. In some countries, policy makers may also face pressure to expand targeted social assistance or protect essential public services to mitigate the broader economic and social consequences of the conflict. Meanwhile, the\nNote: The chapter was prepared by Carlos Arteta, Steven Kamin, and Franz Ulrich Ruch, with contributions from Reina Eskimez and Jiwon Lee.",
+     "meta": {
+      "chapter": 3,
+      "chapter_title": "A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs",
+      "h1": "Introduction",
+      "h1_key": "introduction",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Introduction",
+      "page": 109,
+      "pages": "109-112",
+      "chunk_id": "gep-p162"
+     }
+    },
+    {
+     "page": 109,
+     "pages": "109-112",
+     "label": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Introduction | pp.109-112",
+     "kind": "text",
+     "bbox": "",
+     "text": "Note: The chapter was prepared by Carlos Arteta, Steven Kamin, and Franz Ulrich Ruch, with contributions from Reina Eskimez and Jiwon Lee.\nTo be sure, EMDEs with strong credit ratings weathered the pandemic and subsequent rise in global interest rates relatively well, as indicated by the limited widening of their sovereign spreads— the difference between yields on foreign-currency bonds issued by their governments and those on the safest bonds, usually U.S. Treasuries (figure 3.1.C). However, EMDEs with weaker credit ratings experienced much larger increases in spreads, reflecting market expectations that these economies would face greater challenges servicing their bonds in an environment of higher debt loads, higher interest rates, and slower growth. In consequence, the share of lowand middle-income countries either in, or at high risk of, debt distress rose from 26 percent in 2015 to about 50 percent in 2026 (figure 3.1.D). Economies in fragile and conflict-affected situations (FCS) have become particularly vulnerable to debt distress.1\nIncreased debt may boost debt-service costs not only because interest rates are applied to a higher level of debt but also because the interest rates payable may be higher for governments with higher levels of debt, reflecting the increased risks of default, monetization, and inflation. Against this backdrop, this chapter explores the impact of rising government debt on the interest rates paid by EMDE governments, by addressing the following questions:\n• By how much do increases in sovereign debt boost interest rates in EMDEs?\n• How do government bond yields in advanced economies and increases in their public debt affect EMDE interest rates?\n• How do domestic vulnerabilities and tight global financial conditions affect the impact of debt on EMDE interest rates?\n• What are the policy implications?\nFIGURE 3.1 Implications of rising government debt in EMDEs\nGovernment debt in EMDEs has increased significantly since the early 2010s. Rising debt levels and higher interest rates have resulted in a sharp increase in debt-service costs over that period. EMDEs with weaker credit ratings experienced much larger increases in spreads at the onset of the pandemic in 2020 and the Federal Reserve tightening cycle in 2022. The number of lowand middle-income EMDEs at high risk of or already in debt distress has doubled in the last decade.",
+     "meta": {
+      "chapter": 3,
+      "chapter_title": "A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs",
+      "h1": "Introduction",
+      "h1_key": "introduction",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Introduction",
+      "page": 109,
+      "pages": "109-112",
+      "chunk_id": "gep-p163"
+     }
+    },
+    {
+     "page": 127,
+     "pages": "127-129",
+     "label": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Policy implications | pp.127-129",
+     "kind": "text",
+     "bbox": "",
+     "text": "Moreover, domestic debt markets may pose risks for EMDEs and increase borrowing costs for private firms. Domestic debt markets are dominated by domestic banks and a narrow set of institutional investors, limiting secondary-market liquidity and reinforcing the sovereign–bank nexus. Domestic banks, on average, hold about 28 percent of their assets in domestic sovereign bonds—equivalent to many multiples of regulatory capital, implying substantial exposure to sovereign risk (World Bank 2024a). Private domestic firms are also disadvantaged by rising sovereign debt, with corporate yields increasing in tandem with sovereign yields. This implies that further sovereign debt increases disproportionately push up the economy-wide cost of capital (World Bank, forthcoming).\nEven so, provided they are well-regulated, the benefits of domestic debt markets likely outweigh the costs, suggesting that governments should prioritize their development and draw on them to finance their deficit spending. Deep and efficient domestic government bond markets are vital for sustainable economic growth (Hashimoto et al. 2021; Meh and Schmukler 2025; OECD 2025). These markets can provide resilience to domestic and external shocks, mitigate the currency mismatch and risks from borrowing in foreign currency, foster private sector capital market development, help adequately price risk (when financial repression is absent), and empower central banks to effectively implement monetary policy. Key elements of domestic-currency bond\nexemptions, and selectively increasing tax rates while minimizing distortions can help raise government revenues (IMF and World Bank 2024a). Reducing informality and supporting formal job creation could also expand the tax base and increase the fiscal multiplier. On the expenditure side, policy makers should seek to improve efficiency of government services and replace broad-based subsidies with better-targeted support for vulnerable populations. In some cases, debtfor-development swaps, which replace sovereign debt for commitments to support development objectives, can create fiscal space for investments in human capital and other growth-enhancing priorities while supporting debt sustainability (IMF and World Bank 2024b). For countries at high risk of, or already in, debt distress, the G20 Common Framework provides a multilateral pathway for debt restructuring. However, the process requires greater transparency, faster coordination, and enhanced information-sharing to secure sufficient and timely debt relief (Chen and Hart 2025; IMF, World Bank, and G20 Presidency 2026).",
+     "meta": {
+      "chapter": 3,
+      "chapter_title": "A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs",
+      "h1": "Policy implications",
+      "h1_key": "policy implications",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Chapter 3: A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs > Policy implications",
+      "page": 127,
+      "pages": "127-129",
+      "chunk_id": "gep-p195"
+     }
+    }
+   ],
+   "route": {
+    "chapter": 3
+   },
+   "seconds": 1.3,
+   "pass": true,
+   "notes": [],
+   "retrieval_ok": true,
+   "retrieval_note": "top sources match {'chapter': 3}"
+  }
+ },
+ "gep-3": {
+  "question": "According to the executive summary, what are the main risks?",
+  "uc": 2,
+  "naive": {
+   "answer": "I could not find this in the document.",
+   "sources": [
+    {
+     "page": 12,
+     "pages": "12",
+     "label": "p.12 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": ".10 \nRisks to the outlook .................................................................................. 32 \n1.11 \nGlobal policy challenges ............................................................................ 35 \n1.12 \nEMDE monetary and fiscal policy challenges ............................................ 37 \n1.13 \nEMDE structural policy challenges ........................................................... 39 \n2.1 \nRecent developments and outlook ....................................",
+     "meta": {
+      "page": 12,
+      "chunk_id": "naive2-51",
+      "pages": "12"
+     }
+    },
+    {
+     "page": 12,
+     "pages": "12",
+     "label": "p.12 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "s and outlook ............................................................ 51 \n2.2 \nRisks ......................................................................................................... 52 \nB2.1.1 \nLICs: Recent developments ...................................................................... 55 \nB2.1.2 \nLICs: Outlook and risks ........................................................................... 56 \n2.3  \nEAP: Outlook ............................................................",
+     "meta": {
+      "chunk_id": "naive2-52",
+      "page": 12,
+      "pages": "12"
+     }
+    },
+    {
+     "page": 9,
+     "pages": "9",
+     "label": "p.9 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": ".. 29 \nGlobal outlook and risks ............................................................................................. 30 \nRisks to the outlook ............................................................................................. 30 \nPolicy challenges ......................................................................................................... 34 \nKey global challenges ............................................................................................ 34 \nEMDE",
+     "meta": {
+      "pages": "9",
+      "chunk_id": "naive2-23",
+      "page": 9
+     }
+    },
+    {
+     "page": 172,
+     "pages": "172",
+     "label": "p.172 | fixed 500-char chunk",
+     "kind": "text",
+     "bbox": "",
+     "text": "ng the cost and risk of the public",
+     "meta": {
+      "chunk_id": "naive2-1517",
+      "pages": "172",
+      "page": 172
+     }
+    }
+   ],
+   "route": {},
+   "seconds": 0.7,
+   "pass": false,
+   "notes": [
+    "missing: downside",
+    "missing: escalation / hostilities / commodity / energy / trade"
+   ],
+   "retrieval_ok": null,
+   "retrieval_note": ""
+  },
+  "smart": {
+   "answer": "According to the executive summary, the main risks are:\n\n- A renewed escalation of hostilities or more prolonged disruptions to commodity flows, which could raise commodity prices, intensify inflation and food insecurity, trigger financial stress, and lower growth.  \n- Severe energy‑supply disruptions accompanied by substantial financial stress, potentially pushing global growth down to 1.3 percent in 2026.  \n- Persistent trade‑policy uncertainty, geopolitical strains, and weather‑related shocks.  \n\nThese risks are highlighted as skewed to the downside in the outlook. [p. 19‑21]",
+   "sources": [
+    {
+     "page": 19,
+     "pages": "19-21",
+     "label": "Front matter > Executive Summary | pp.19-21",
+     "kind": "text",
+     "bbox": "",
+     "text": "Te global economy is facing another major shock. Te conflict in the Middle East has triggered sharp increases in energy prices, renewed inflationary pressures, and fueled expectations of tighter monetary policy. Global growth is projected to slow to 2.5 percent in 2026, from 2.9 percent in 2025—the lowest rate since the COVID-19 pandemic—amid weaker prospects for economies dependent on energy imports and those directly aﬀected by hostilities. Activity is expected to firm in 2027–28 as energy supplies recover, monetary easing resumes, and trade strengthens.\nGrowth in emerging market and developing economies (EMDEs) is expected to slow to 3.6 percent this year. For all EMDE regions, growth this year is forecast to be weaker than in 2025. Per capita income growth in EMDEs is projected to slow in 2026 to its weakest pace since the pandemic. Te level of per capita income across EMDEs excluding China and India, relative to advanced economies, is not expected to return to the pre-pandemic level until after 2028, implying nearly a decade of lost income convergence.\nRisks to the outlook remain skewed to the downside. A renewed escalation of hostilities or more prolonged disruptions to commodity flows could further raise commodity prices, intensify inflationary pressures and food insecurity, trigger financial stress, and lower growth. If energy supply disruptions prove more severe than assumed and are accompanied by substantial financial stress, global growth could fall to just 1.3 percent in 2026. Persistent trade policy uncertainty, geopolitical strains, and weatherrelated shocks also pose material risks. On the upside, broader investment in and adoption of artificial intelligence (AI) could lift activity.\nPolicy action is critical to address ongoing challenges. Enhanced global cooperation is needed to safeguard energy and food security, bolster the trading system, and advance the energy transition. Domestically, policy makers will need to balance controlling inflation with\nsupporting activity, strengthen fiscal sustainability, and maintain financial stability. Slower growth prospects translate into reduced investment, constrained hiring, and tighter fiscal space, compounding the challenge of creating jobs in EMDEs with growing workforces in an era of potentially transformative change linked to AI. Meeting this challenge will require a concerted agenda centered on the conditions for job creation: investing in physical, human, and digital capital; fostering a business-friendly environment; and mobilizing private investment.\nIn addition to the global and regional outlooks, this edition of Global Economic Prospects features two analytical chapters. One chapter examines the impact of government debt on interest rates. Another chapter considers the challenges of fiscal policy in commodity-exporting EMDEs.",
+     "meta": {
+      "chapter": 0,
+      "chapter_title": "Front matter",
+      "h1": "Executive Summary",
+      "h1_key": "executive summary",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Front matter > Executive Summary",
+      "page": 19,
+      "pages": "19-21",
+      "chunk_id": "gep-p15"
+     }
+    },
+    {
+     "page": 19,
+     "pages": "19-21",
+     "label": "Front matter > Executive Summary | pp.19-21",
+     "kind": "text",
+     "bbox": "",
+     "text": "Although sovereign wealth funds (SWFs) and fiscal rules have helped smooth spending over commodity cycles in some countries, they oﬀer limited protection amid intensifying spending pressures after commodity shocks. Policy implications point to an integrated approach combining credible fiscal rules, well-governed SWFs, independent fiscal councils, strengthened debt management, revenue diversification, and robust institutions. Together, such reforms are critical to enhancing fiscal resilience, reducing volatility, supporting sustainable and inclusive growth, and boosting job creation.\nAE AI ASEAN CPI EAP ECA EMBI EMBIG EMDEs FAO FCS FDI FY GCC GDP GNFS ICRG ICT IMF LAC LIC LNG MNA ODA OECD PDM PMI PPP RTA SAR SOE SSA SWF TFP UNCTAD USMCA VIX WEO",
+     "meta": {
+      "chapter": 0,
+      "chapter_title": "Front matter",
+      "h1": "Executive Summary",
+      "h1_key": "executive summary",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Front matter > Executive Summary",
+      "page": 19,
+      "pages": "19-21",
+      "chunk_id": "gep-p17"
+     }
+    },
+    {
+     "page": 19,
+     "pages": "19-21",
+     "label": "Front matter > Executive Summary | pp.19-21",
+     "kind": "text",
+     "bbox": "",
+     "text": "A Rising Challenge: Sovereign Debt Levels and Interest Rates in EMDEs. Rising government debt poses a key challenge for EMDEs, as it leads to higher interest rates, higher debt-service payments, and a greater likelihood of debt distress. Debt levels are positively associated with dollar-denominated sovereign bond spreads and domestic-currency government bond yields. Te relationship with rising debt is non-linear: the increases in spreads or yields associated with increases in debt-to-GDP ratios are greater the higher the debt-to-GDP ratio.\nTe increase in EMDE debt-to-GDP ratios since 2010 is associated with increases in sovereign spreads and domestic-currency yields of about 110 and 30 basis points, respectively. Rising debt in advanced economies, by pushing up yields in those economies, has added further to the increase in EMDE interest rates. With EMDE government debt at historically high levels, additional borrowing may lead to progressively larger increases in interest rates. Rising debt has led to even larger increases in interest rates in countries with a history of default, low credit ratings, frontier market status, heavy reliance on short-term debt, and weak governance.\nTese findings underscore the importance of strengthening fiscal positions. Tis can be achieved through stronger domestic revenue mobilization, more eﬃcient public spending, improved debt management, support for domestic debt market development, and, where appropriate, debt-for-development swaps. By helping contain borrowing costs and preserve fiscal space, these measures can also support the infrastructure, services, and private investment needed for long-term growth and job creation.\nNavigating Volatility: Fiscal Policy and Commodity Price Swings. Large commodity market disruptions—most recently triggered by the conflict in the Middle East—have brought renewed attention to the persistent fiscal challenges faced by commodity-exporting EMDEs. Since 2000, fiscal positions in these economies have generally been weaker than those in other EMDEs, reflecting lower and more volatile revenues, commodity price swings, and limited buﬀer accumulation in good times.\nGovernment debt across EMDEs has risen since the global financial crisis, but commodity exporters are especially vulnerable. A 1 percent increase in commodity prices raises both revenues\nand primary spending in commodity exporters by about 0.4 percent after five years, suggesting that revenue windfalls are gradually spent rather than saved. Fiscal positions over commodity price cycles vary across exporters of diﬀerent commodities. Primary balances in energy and metal exporters strengthen during booms and worsen in slumps, mainly as a result of revenue swings, while primary spending remains broadly contained; debt ratios fall in booms and rise in slumps. In contrast, agricultural exporters increase spending in booms, oﬀsetting revenue gains and leading to more lasting debt accumulation.",
+     "meta": {
+      "chapter": 0,
+      "chapter_title": "Front matter",
+      "h1": "Executive Summary",
+      "h1_key": "executive summary",
+      "h2": "",
+      "box": "",
+      "box_id": "",
+      "region": "",
+      "kind": "text",
+      "section_path": "Front matter > Executive Summary",
+      "page": 19,
+      "pages": "19-21",
+      "chunk_id": "gep-p16"
+     }
+    }
+   ],
+   "route": {
+    "h1_key": "executive summary"
+   },
+   "seconds": 10.5,
+   "pass": true,
+   "notes": [],
+   "retrieval_ok": true,
+   "retrieval_note": "top sources match {'h1_key': 'executive summary'}"
+  }
+ }
+}

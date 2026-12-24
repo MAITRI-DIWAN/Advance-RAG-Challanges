@@ -1,0 +1,16 @@
+# Free stack: Groq (free API key) + bge-small embeddings (local) + Qdrant + LangChain + PyMuPDF + pdfplumber
+langchain
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-qdrant
+langchain-huggingface
+qdrant-client
+sentence-transformers
+pymupdf
+pdfplumber
+pdfminer.six
+rank-bm25
+python-dotenv
+streamlit
+google-generativeai

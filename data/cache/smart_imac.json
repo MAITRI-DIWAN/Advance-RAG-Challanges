@@ -1,0 +1,893 @@
+[
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac]\nSmarter chemistry[^5] • Arsenic-free glass • Mercury-free • Brominated flame retardant–free • PVC-free\nFootnotes: [^5] Apple’s Regulated Substances Specification describes Apple’s restrictions on the use of certain chemical substances in materials in Apple products, accessories, manufacturing processes, and packaging used for shipping products to Apple’s end customers. Restrictions are derived from international laws or directives, regulatory agencies, eco-label requirements, environmental standards, and Apple policies. Every Apple product is free of PVC and phth",
+  "meta": {
+   "chunk_id": "imac-0",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac]\nDate introduced October 28, 2024",
+  "meta": {
+   "chunk_id": "imac-1",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac > Longevity]\nWe assessed iMac in our Reliability Testing Lab using rigorous testing methods that simulate customers’ experiences.\n6",
+  "meta": {
+   "chunk_id": "imac-2",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac > Longevity",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac > Recovery]\nReturn your device through Apple Trade In—at a retail store or online—and we’ll give it a new life or recycle it for free.",
+  "meta": {
+   "chunk_id": "imac-3",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac > Recovery",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac > Progress toward our 2030 goal]\nMore than 15% recycled content[^1] Over 20% of manufacturing electricity sourced from renewable energy[^2]\nFootnotes: [^1] Product recycled or renewable content is the mass of certified recycled material relative to the overall mass of the device, not including packaging or in-box accessories. [^2] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its supp",
+  "meta": {
+   "chunk_id": "imac-4",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac > Progress toward our 2030 goal",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac > Packaging]\n100% fiber-based, due to our work to remove plastic in packaging[^3] 100% recycled or responsibly sourced wood fibers[^4]\nFootnotes: [^3] Breakdown of U.S. retail packaging by weight. Adhesives, inks, and coatings are excluded from our calculations of plastic content and packaging weight. [^4] For more information about our work to protect and create responsibly managed forests, please read our Environmental Progress Report.",
+  "meta": {
+   "chunk_id": "imac-5",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac > Packaging",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac > Supplier Code of Conduct]\nThrough the Apple Supplier Code of Conduct, we set strict standards for safeguarding people and the environment in our supply chain.",
+  "meta": {
+   "chunk_id": "imac-6",
+   "page": 1,
+   "pages": "1",
+   "kind": "callout",
+   "section": "Product Environmental Report iMac > Supplier Code of Conduct",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac | visual rows, ' | ' separates columns]\nOctober 28, 2024\nour 2030 goal | Packaging | Supplier Code of Conduct\nMore than 15% recycled content1 | 100% fiber-based, due to our work to | Through the Apple Supplier Code\nremove plastic in packaging 3 | of Conduct, we set strict standards\nOver 20% of manufacturing electricity\nsourced from renewable energy2 | 100% recycled or responsibly sourced\nwood fibers4\nSmarter chemistry5 | Longevity | Recovery\niMac uses 100% recycled aluminum in the stand\n6",
+  "meta": {
+   "chunk_id": "imac-7",
+   "page": 1,
+   "pages": "1",
+   "kind": "row_view",
+   "section": "Product Environmental Report iMac",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.1 | Product Environmental Report iMac | CHART: labels grouped per bar/column, top to bottom]\nColumn 1: iMac\nColumn 2: Supplier Code of Conduct Through the Apple Supplier Code | of Conduct, we set strict standards | for safeguarding people and the | environment in our supply chain. | Recovery Return your device through Apple Trade In—at | a retail store or online—and we’ll give | it a new life or recycle it for free.\nColumn 3: 6",
+  "meta": {
+   "chunk_id": "imac-8",
+   "page": 1,
+   "pages": "1",
+   "kind": "chart",
+   "section": "Product Environmental Report iMac",
+   "bbox": "284.1,0.0,579.1,792.0"
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral]\nWe’ve reduced emissions for iMac (two ports) with 256GB by more than 20 percent against our business-as-usual scenario as modeled by Apple.[^7] This device contains more than 15 percent recycled content, including 100 percent recycled aluminum in the stand, reducing total product emissions by about 13 percent. We’re also working with our suppliers to transition to 100 percent low-carbon electricity for Apple production. The low-carbon electricity solutions that suppliers have already implemented to date have reduced product emissions by 5 percent\nFootnotes: [^7] Carbon reductions are calculated against a product-specific business-as-usual scenario as modeled by Apple: 1) No use of clean electricity for manufacturing or product use, beyond what is already available on the latest modeled grid (based on regional emissions factors). 2) Apple’s carbon intensity of key materials as of 2015 (our baseline year for our 2030 product carbon neutrality goal). Carbon intensity of materials reflects use of recycled co",
+  "meta": {
+   "chunk_id": "imac-9",
+   "page": 2,
+   "pages": "2",
+   "kind": "text",
+   "section": "Progress toward carbon neutral",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral]\n. In our carbon footprint calculations, we also account for the emissions necessary to generate low-carbon electricity, specifically to manufacture and maintain renewable energy infrastructure, like wind and solar farms.",
+  "meta": {
+   "chunk_id": "imac-10",
+   "page": 2,
+   "pages": "2",
+   "kind": "text",
+   "section": "Progress toward carbon neutral",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral]\n–99 kg Emissions reductions\n346 kg iMac emissions[^10]\nMaterials and process emissions\nElectricity for manufacturing\nElectricity for manufacturing\nElectricity for product use Electricity for product use\nTransportation\nTransportation Transportation\nMaterials and process emissions\nMaterials and process emissions\nElectricity for product use\nElectricity for manufacturing\nRecycled and low-carbon materials[^8]\n445 kg Baseline emissions[^7]\nNon-air shipping\nRenewable energy emissions[^11]\nLow-carbon electricity[^9]\nFootnotes: [^7] Carbon reductions are calculated against a product-specific business-as-usual scenario as modeled by Apple: 1) No use of clean electricity for manufacturing or product use, beyond what is already available on the latest modeled grid (based on regional emissions factors). 2) Apple’s carbon intensity of key materials as of 2015 (our baseline year for our 2030 product carbon neutrality goal). Carbon intensity of materials reflects use of recycled co [^8] We calculate emissions savings from the use of recycled or low-carbon materials in our products by comparing the carbon intensity of key materials today with their 2015 baseline for Apple products or using industry average data. We currently only quantify the carbon savings from the use of recycled aluminum, titanium, stainless steel, lithium, cobalt, tungsten, and gold in select parts for select products. This means the actual emissions avoided  [^9] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from clean electricity by attributing to our carbon model clean energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. Included in this number is only clean electricity that Apple or its suppliers have procured as part of Apple’s Supplier Clean Energy Program. [^10] Greenhouse gas emissions were calculated using a life cycle assessment methodology in accordance with ISO 14040, 14044, and 14067 standards and based on iMac (two ports) with 512GB storage configuration. The life cycle assessment boundary for this product includes the physical product and all of its components, packaging, as well as all in-box accessories. [^11] Renewable energy emissions are too small to be visible on the chart.",
+  "meta": {
+   "chunk_id": "imac-11",
+   "page": 2,
+   "pages": "2",
+   "kind": "text",
+   "section": "Progress toward carbon neutral",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral]\nTable: Progress toward carbon neutral\n| Recycled and low-carbon materials8 |  |  |  |\n|---|---|---|---|\n| Materials and process emissions |  |  |  |\n|  |  |  | Materials and process emissions |\n| Low-carbon electricity9 |  |  |  |\n| Electricity for manufacturing |  |  |  |\n|  |  |  | Electricity for manufacturing |\n| Electricity for product use |  |  |  |\n|  |  |  | Electricity for product use |\n| Non-air shipping |  |  |  |\n| Transportation |  |  | Transportation |\nRow by row:\nMaterials and process emissions: \n(row): value = Materials and process emissions\nLow-carbon electricity9: \nElectricity for manufacturing: \n(row): value = Electricity for manufacturing\nElectricity for product use: \n(row): value = Electricity for product use\nNon-air shipping: \nTransportation: value = Transportation",
+  "meta": {
+   "chunk_id": "imac-12",
+   "page": 2,
+   "pages": "2",
+   "kind": "table",
+   "section": "Progress toward carbon neutral",
+   "bbox": "332.3,280.8,500.0,681.0"
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral | visual rows, ' | ' separates columns]\nWe’ve reduced emissions for iMac (two ports) with 256GB by more than 20 percent against\nour business-as-usual scenario as modeled by Apple.7 This device contains more than\n15 percent recycled content, including 100 percent recycled aluminum in the stand, reducing\ntotal product emissions by about 13 percent. We’re also working with our suppliers to transition\nto 100 percent low-carbon electricity for Apple production. The low-carbon electricity solutions\nthat suppliers have already implemented to date have reduced product emissions by 5 percent.\n445 kg | –99 kg\nBaseline emissions7 | Emissions reductions\nmaterials8\n346 kg\nMaterials | emissions10\nelectricity9\nemissions11",
+  "meta": {
+   "chunk_id": "imac-13",
+   "page": 2,
+   "pages": "2",
+   "kind": "row_view",
+   "section": "Progress toward carbon neutral",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.2 | Progress toward carbon neutral | CHART: labels grouped per bar/column, top to bottom]\nColumn 1: 445 kg | Baseline emissions 7 | Materials and process emissions | Electricity for manufacturing Electricity | for product use Transportation\nColumn 2: –99 kg | Emissions reductions Recycled and | low-carbon | materials 8 | Materials and process emissions | Low-carbon | electricity 9 | Electricity for manufacturing Electricity | for product use Non-air shipping | Transportation Renewable energy | emissions 11\nColumn 3: 346 kg | iMac | emissions 10 | Materials and process emissions | Electricity for manufacturing Electricity | for product use Transportation",
+  "meta": {
+   "chunk_id": "imac-14",
+   "page": 2,
+   "pages": "2",
+   "kind": "chart",
+   "section": "Progress toward carbon neutral",
+   "bbox": "228.0,220.0,510.0,751.0"
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage]\nWe take responsibility for our products throughout their life cycles—including the materials they are made of, the people who assemble them, and how they are recycled at end of life. And we focus on the areas where we can make the biggest difference for our planet: reducing our impact on climate change, conserving important resources, and using safer materials.\nWe sell millions of products. So making even small adjustments can have a meaningful impact.\nDesign and\nSource Maximize the use of recycled content and responsibly source primary materials",
+  "meta": {
+   "chunk_id": "imac-15",
+   "page": 3,
+   "pages": "3",
+   "kind": "text",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage]\nReuse products through Apple Trade In and maximize material recovery at end of life",
+  "meta": {
+   "chunk_id": "imac-16",
+   "page": 3,
+   "pages": "3",
+   "kind": "callout",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage]\nMinimize emissions from product use, enhance product longevity, and seek to avoid exposure to harmful chemicals",
+  "meta": {
+   "chunk_id": "imac-17",
+   "page": 3,
+   "pages": "3",
+   "kind": "callout",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage]\nUphold high standards of labor and human rights, health and safety, and minimizing our environmental impact",
+  "meta": {
+   "chunk_id": "imac-18",
+   "page": 3,
+   "pages": "3",
+   "kind": "callout",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage]\nRemove plastic from our packaging and minimize emissions from transportation",
+  "meta": {
+   "chunk_id": "imac-19",
+   "page": 3,
+   "pages": "3",
+   "kind": "callout",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.3 | Taking responsibility for our products at every stage | CHART: labels grouped per bar/column, top to bottom]\nColumn 1: Use Minimize emissions from product use, enhance product | longevity, and seek to avoid exposure to harmful chemicals\nColumn 2: Design and Source Maximize the use of recycled | content and responsibly source primary materials\nColumn 3: Package and Ship Remove plastic from our | packaging and minimize emissions from transportation\nColumn 4: Make",
+  "meta": {
+   "chunk_id": "imac-20",
+   "page": 3,
+   "pages": "3",
+   "kind": "chart",
+   "section": "Taking responsibility for our products at every stage",
+   "bbox": "228.9,222.7,518.3,617.4"
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source]\nSmarter chemistry iMac is free of harmful substances like brominated flame retardants, PVC, phthalates, arsenic in the glass, and mercury.[^5] And 100 percent of the materials in iMac are covered by our Regulated Substances Specification. We go beyond what’s required by aiming to understand the nonregulated substances in every part of every product—an effort that requires an industry-leading level of transparency through the entire supply chain. We consistently identify the makeup of over 80 percent by mass of iMac devices.\nGold. We use 100 percent recycled gold in the plating of multiple printed circuit boards.\nPlastic. We use at least 50 percent recycled plastic in 13 components.\nFootnotes: [^5] Apple’s Regulated Substances Specification describes Apple’s restrictions on the use of certain chemical substances in materials in Apple products, accessories, manufacturing processes, and packaging used for shipping products to Apple’s end customers. Restrictions are derived from international laws or directives, regulatory agencies, eco-label requirements, environmental standards, and Apple policies. Every Apple product is free of PVC and phth",
+  "meta": {
+   "chunk_id": "imac-21",
+   "page": 4,
+   "pages": "4",
+   "kind": "text",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source]\nPlastic. We use at least 50 percent recycled plastic in 13 components.\nAluminum. We use 100 percent recycled aluminum in the stand.\nTin. We use 100 percent recycled tin in the solder of multiple printed circuit boards. Rare earth elements. We use 100 percent recycled rare earth elements in all magnets, representing 99 percent of the total rare earth elements in the device.\nCopper. We use 100 percent recycled copper in multiple printed circuit boards. We also use 100 percent recycled copper in multiple thermal module components.[^14]\nFootnotes: [^14] Recycled copper in the thermal module applies to iMac (four ports) only.",
+  "meta": {
+   "chunk_id": "imac-22",
+   "page": 4,
+   "pages": "4",
+   "kind": "text",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source]\niMac contains more than 15 percent recycled content.[^1]\nFootnotes: [^1] Product recycled or renewable content is the mass of certified recycled material relative to the overall mass of the device, not including packaging or in-box accessories.",
+  "meta": {
+   "chunk_id": "imac-23",
+   "page": 4,
+   "pages": "4",
+   "kind": "text",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source]\nTo conserve important resources, we work to reduce the material we use and aim to one day source only recycled or renewable materials for our products. And as we make this transition, we remain committed to the responsible sourcing of primary materials. We’re proud to be recognized as a worldwide leader in the responsible sourcing of minerals in our products. We map many materials, some to the mineral source, and establish the strictest standards for smelters and refiners",
+  "meta": {
+   "chunk_id": "imac-24",
+   "page": 4,
+   "pages": "4",
+   "kind": "text",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source]\n. Apple also requires all identified tin, tantalum, tungsten, gold, cobalt, and lithium smelters and refiners to participate in third-party audits.[^12]By 2025, we plan to use 100 percent recycled cobalt in all Apple-designed batteries,[^13] 100 percent recycled tin soldering and 100 percent recycled gold plating in all Apple-designed rigid and flexible printed circuit boards, and 100 percent recycled rare earth elements in all magnets. Our product designs also consider the safety of those who make, use, and recycle our products, restricting the use of hundreds of harmful substances. Our standards go beyond what’s required by law to protect people and the environment.\nFootnotes: [^12] We map materials in our supply chain and publish a list of identified tin, tantalum, tungsten, gold (3TG), cobalt, and lithium smelters and refiners in our supply chain. Third-party assessments seek to confirm sourcing practices and are part of our responsible sourcing program. In addition, our efforts consider a broad range of risks, including social, environmental, human rights, and governance risks. [^13] All cobalt in the battery claims or references use mass balance allocation.",
+  "meta": {
+   "chunk_id": "imac-25",
+   "page": 4,
+   "pages": "4",
+   "kind": "text",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.4 | Design and Source | visual rows, ' | ' separates columns]\niMac contains more than 15 percent recycled content.1\nand lithium smelters and refiners to participate in third-party audits.12 By 2025, we plan to use\n100 percent recycled cobalt in all Apple-designed batteries,13 100 percent recycled tin soldering\nand 100 percent recycled gold plating in all Apple-designed rigid and flexible printed circuit boards,\nand 100 percent recycled rare earth elements in all magnets. Our product designs also consider\nAluminum. We use 100 percent recycled | Copper. We use 100 percent recycled | Gold. We use 100 percent recycled gold in\nWe also use 100 percent recycled copper\nin multiple thermal module components.14\nPlastic. We use at least 50 percent | Rare earth elements. We use | Tin. We use 100 percent recycled tin in the\nrecycled plastic in 13 components. | 100 percent recycled rare earth elements | solder of multiple printed circuit boards.\nin all magnets, representing 99 percent of\nthe glass, and mercury.5 And 100 percent of the materials in iMac are covered by our Regulated\nover 80 percent by mass of iMac devices.",
+  "meta": {
+   "chunk_id": "imac-26",
+   "page": 4,
+   "pages": "4",
+   "kind": "row_view",
+   "section": "Design and Source",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make]\nThe Apple Supplier Code of Conduct sets strict standards for safeguarding people and the environment in our supply chain. Every year, we assess our suppliers’ performance in upholding the standards required by our Code.",
+  "meta": {
+   "chunk_id": "imac-27",
+   "page": 5,
+   "pages": "5",
+   "kind": "text",
+   "section": "Make",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make]\nWe work closely with our suppliers to provide safe and healthy workplaces where people are treated with dignity and respect, and to reduce suppliers’ environmental impact. Our requirements apply across our supply chain and include the responsible sourcing of materials. From the strong foundation set by our Code, we go further—from helping suppliers transition to low-carbon electricity, to providing educational opportunities, to supporting suppliers in reducing waste. For more information, see apple.com/supplychain.",
+  "meta": {
+   "chunk_id": "imac-28",
+   "page": 5,
+   "pages": "5",
+   "kind": "text",
+   "section": "Make",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make > Smarter chemicals]\nAll established iMac final assembly supplier sites use safer cleaners and degreasers in their manufacturing processes, as determined by methodologies like the GreenScreen® assessment.[^15]\nFootnotes: [^15] Chemicals that meet GreenScreen® benchmark 3 or 4 or other equivalent methodologies like U.S. EPA Safer Choice are considered safer and preferred for use. GreenScreen® is a comprehensive hazard assessment tool that evaluates substances against 18 different criteria. For more information, visit www.greenscreenchemicals.org.",
+  "meta": {
+   "chunk_id": "imac-29",
+   "page": 5,
+   "pages": "5",
+   "kind": "text",
+   "section": "Make > Smarter chemicals",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make > Zero Waste to Landfill]\nNo established iMac final assembly supplier sites generate any waste sent to landfill.[^16]\nFootnotes: [^16] All established final assembly supplier sites—those that have been Apple suppliers for more than one year— for iMac are third-party verified as Zero Waste by UL LLC (UL 2799 Standard). UL requires at least 90 percent diversion through methods other than waste to energy to achieve Zero Waste to Landfill (Silver 90–94 percent, Gold 95–99 percent, and Platinum 100 percent) designations.",
+  "meta": {
+   "chunk_id": "imac-30",
+   "page": 5,
+   "pages": "5",
+   "kind": "callout",
+   "section": "Make > Zero Waste to Landfill",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make > Supplier energy use]\nOver 20 percent of manufacturing electricity is sourced from supplier low- carbon energy projects, supported by Apple’s Supplier Clean Energy Program.[^2]\nFootnotes: [^2] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its supp",
+  "meta": {
+   "chunk_id": "imac-31",
+   "page": 5,
+   "pages": "5",
+   "kind": "callout",
+   "section": "Make > Supplier energy use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.5 | Make | visual rows, ' | ' separates columns]\nAll established iMac final assembly | No established iMac final assembly | Over 20 percent of manufacturing\ndegreasers in their manufacturing | to landfill.16 | carbon energy projects, supported by\nprocesses, as determined by | Apple’s Supplier Clean Energy Program.2\nGreenScreen® assessment.15",
+  "meta": {
+   "chunk_id": "imac-32",
+   "page": 5,
+   "pages": "5",
+   "kind": "row_view",
+   "section": "Make",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.6 | Package and Ship]\n100% of the packaging[^3] is fiber-based, due to our work to remove plastic in packaging\n76% recycled content in fiber packaging\n100% of the virgin wood fiber in the packaging is responsibly sourced[^17]\nFootnotes: [^3] Breakdown of U.S. retail packaging by weight. Adhesives, inks, and coatings are excluded from our calculations of plastic content and packaging weight.",
+  "meta": {
+   "chunk_id": "imac-33",
+   "page": 6,
+   "pages": "6",
+   "kind": "callout",
+   "section": "Package and Ship",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.6 | Package and Ship]\niMac packaging is 100 percent fiber-based and contains no plastic except for inks, coatings, and adhesives, a milestone toward our commitment to remove plastics from packaging by 2025.[^3]\nFootnotes: [^3] Breakdown of U.S. retail packaging by weight. Adhesives, inks, and coatings are excluded from our calculations of plastic content and packaging weight.",
+  "meta": {
+   "chunk_id": "imac-34",
+   "page": 6,
+   "pages": "6",
+   "kind": "text",
+   "section": "Package and Ship",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.6 | Package and Ship]\nWe are working to improve our packaging across all products, including removing plastics, increasing recycled content, and reducing the volume of our packaging. Our packaging for iMac contains 76 percent recycled content, and we have protected or established enough responsibly managed forests to cover all the new wood fiber we use in our packaging.[^4] This ensures working forests are able to regrow and continue to clean our air and purify our water. As we transport our products from our manufacturers to our consumers, we’re prioritizing less carbon-intensive shipping modes than air transport, such as rail and ocean.\nFootnotes: [^4] For more information about our work to protect and create responsibly managed forests, please read our Environmental Progress Report.",
+  "meta": {
+   "chunk_id": "imac-35",
+   "page": 6,
+   "pages": "6",
+   "kind": "text",
+   "section": "Package and Ship",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.6 | Package and Ship | visual rows, ' | ' separates columns]\niMac packaging is 100 percent fiber-based and contains no plastic\ncommitment to remove plastics from packaging by 2025.3\niMac contains 76 percent recycled content, and we have protected or established enough\nresponsibly managed forests to cover all the new wood fiber we use in our packaging.4 This\n100%\nof the packaging3\n76%\n100%\nresponsibly sourced17",
+  "meta": {
+   "chunk_id": "imac-36",
+   "page": 6,
+   "pages": "6",
+   "kind": "row_view",
+   "section": "Package and Ship",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use]\niMac uses 58 percent less energy than the requirement for ENERGY STAR.[^18]",
+  "meta": {
+   "chunk_id": "imac-37",
+   "page": 7,
+   "pages": "7",
+   "kind": "text",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use]\nWe design our products to be energy efficient, long-lasting, and safe. iMac uses software and power-efficient components that intelligently manage power consumption. We also run our own Reliability and Environmental Testing Labs, where our products go through rigorous testing before they leave our doors. Our support continues throughout each product’s life cycle, with regular software updates to keep devices current. We have also expanded access to safe, reliable, and secure repairs by increasing the number of Apple Authorized Service Providers (AASPs)",
+  "meta": {
+   "chunk_id": "imac-38",
+   "page": 7,
+   "pages": "7",
+   "kind": "text",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use]\n. To address emissions tied to the electricity our products use, we are building lowcarbon energy projects and engaging with our customers to educate and provide opportunities to support the decarbonization of the grid.",
+  "meta": {
+   "chunk_id": "imac-39",
+   "page": 7,
+   "pages": "7",
+   "kind": "text",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use]\niMac features a durable unibody construction and has undergone rigorous testing for durability.",
+  "meta": {
+   "chunk_id": "imac-40",
+   "page": 7,
+   "pages": "7",
+   "kind": "callout",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use]\nWe apply rigorous controls for materials users touch—all based on recommendations from toxicologists and dermatologists.\nEnergy consumption of ENERGY STAR–rated products Apple devices consistently rank among the high-performing products rated by ENERGY STAR, which sets specifications that typically reflect the 25 percent most energy-efficient devices on the market. iMac consumes 58 percent less energy than the requirement for ENERGY STAR.[^18]",
+  "meta": {
+   "chunk_id": "imac-41",
+   "page": 7,
+   "pages": "7",
+   "kind": "text",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.7 | Use | visual rows, ' | ' separates columns]\niMac uses 58 percent less energy than the requirement for ENERGY\nSTAR.18\nwhich sets specifications that typically reflect the 25 percent most energy-efficient devices\non the market. iMac consumes 58 percent less energy than the requirement for ENERGY STAR.18",
+  "meta": {
+   "chunk_id": "imac-42",
+   "page": 7,
+   "pages": "7",
+   "kind": "row_view",
+   "section": "Use",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover]\nReturn your product with Apple Trade In, in-store or online, and we’ll ensure it has a long life or recycle it for free.",
+  "meta": {
+   "chunk_id": "imac-43",
+   "page": 8,
+   "pages": "8",
+   "kind": "text",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover]\nWe design our products to be durable so they are used longer. And we want the materials in our products to live on in other products. That’s why we launched Apple Trade In—it provides customers with product end-of-life options. With Apple Trade In, you can get a great value for your current device and apply it toward a new one or get an Apple Store Gift Card. If your device isn’t eligible for credit, we’ll recycle it for free through product take-back and recycling collection programs.[^19] And even after a product reaches the end of its life, the materials within it can serve the next generation of products",
+  "meta": {
+   "chunk_id": "imac-44",
+   "page": 8,
+   "pages": "8",
+   "kind": "text",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover]\n. We provide or participate in product take-back and recycling collection programs in 99 percent of the countries where we sell products. We work with best-in-class recyclers to maximize the potential of the recycling materials stream and drive our efforts to close the loop on key materials. We define best-in-class recyclers as those capable of recovering materials at high rates and doing so with better environmental and safety performance. We’re also creating Apple Recycler Guides to provide guidance for professional electronics recyclers on how to safely disassemble Apple products to maximize recovery of resources",
+  "meta": {
+   "chunk_id": "imac-45",
+   "page": 8,
+   "pages": "8",
+   "kind": "text",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover]\n. The guides provide valuable insight into the steps for recycling and locations of materials in the products.",
+  "meta": {
+   "chunk_id": "imac-46",
+   "page": 8,
+   "pages": "8",
+   "kind": "text",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover]\nFor more information on how to recycle your products at end of life, visit:",
+  "meta": {
+   "chunk_id": "imac-47",
+   "page": 8,
+   "pages": "8",
+   "kind": "callout",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.8 | Recover | visual rows, ' | ' separates columns]\nprograms.19 And even after a product reaches the end of its life, the materials within it can serve\ncollection programs in 99 percent of the countries where we sell products. We work with",
+  "meta": {
+   "chunk_id": "imac-48",
+   "page": 8,
+   "pages": "8",
+   "kind": "row_view",
+   "section": "Recover",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\nBio-based plastics: Bio-based plastics are made from biological sources rather than from fossil-fuel sources. Bio-based plastics allow us to reduce reliance on fossil fuels. Carbon footprint: Estimated emissions are calculated in accordance with guidelines and requirements as specified by ISO 14040, ISO 14044, and ISO 14067. There is inherent uncertainty in modeling carbon emissions due primarily to data limitations. For the top component contributors to Apple’s carbon emissions, Apple addresses this uncertainty by developing detailed process-based environmental models with Apple-specific parameters",
+  "meta": {
+   "chunk_id": "imac-49",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. For the remaining elements of Apple’s carbon footprint, we rely on industry average data and assumptions. We calculate carbon emissions using the 100-year time horizon global warming potentials (GWP100) from the IPCC Sixth Assessment Report (AR6), including biogenic carbon. Our carbon footprint calculation includes emissions for the following life cycle phases in CO[^2] equivalency (CO[^2]e): • Production: Includes the extraction, production, and transportation of raw materials, as well as the manufacture, transport, and assembly of all parts and product packaging\nFootnotes: [^2] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its supp",
+  "meta": {
+   "chunk_id": "imac-50",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. • Transport: Includes ground, air, and sea transportation of the finished product and its associated packaging from manufacturing site directly to customers or regional distribution hubs. Regional transport is modeled using average distances. • Use: Apple assumes a three-year period for power use by first owners for iOS and watchOS devices and a four-year period for macOS, iPadOS, and tvOS devices. Product use scenarios are based on historical customer use data for similar products. Energy use is simulated in various ways; for example, by modeling daily battery drain or through performing activities like movie and music playback",
+  "meta": {
+   "chunk_id": "imac-51",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. Geographic differences in the power grid mix have been accounted for at a regional level. • End-of-life processing: Includes transportation from collection hubs to recycling centers and the energy used in mechanical separation and shredding of parts. For more information on our product carbon footprint methodology, visit apple.com/ environment/answers. Low-carbon electricity: Refers to both renewable electricity as well as other fossil-free projects that Apple considers “low-carbon” but not “renewable,” like nuclear and large-impact hydroelectricity projects, which may be included as a result of low-carbon electricity provided by the grid",
+  "meta": {
+   "chunk_id": "imac-52",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. Apple accounts for the carbon impact of building and operating these projects, and so considers them to be low-carbon but not zero-carbon. Low-carbon materials: Refers to materials created using production techniques with reduced carbon impact, such as Elysis (a patented technology that eliminates direct greenhouse gas emissions from the traditional aluminum smelting process) or aluminum smelted using hydroelectricity instead of coal. Recycled materials: Recycling makes better use of finite resources by sourcing from recovered rather than mined materials",
+  "meta": {
+   "chunk_id": "imac-53",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. Recycled content claims for materials used in our products have been verified by an independent third party to a recycled content standard that conforms to ISO 14021. Renewable materials: We define bio-materials as those that can be regenerated in a human lifespan, like wood fibers or sugarcane. Bio-materials can help us use fewer finite resources. But even though bio-materials have the ability to regrow, they are not always managed responsibly. Renewable materials are a type of bio-material managed in a way that enables continuous production without depleting the earth’s resources. That’s why we focus on sources that are certified for their management practices",
+  "meta": {
+   "chunk_id": "imac-54",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions]\n. That’s why we focus on sources that are certified for their management practices. Supplier Clean Energy Program: Since the electricity used to make our products is the largest contributor to our overall carbon footprint, we’re helping our suppliers decarbonize their Apple production, including by transitioning electricity use to 100 percent renewable sources.",
+  "meta": {
+   "chunk_id": "imac-55",
+   "page": 9,
+   "pages": "9",
+   "kind": "text",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.9 | Definitions | visual rows, ' | ' separates columns]\nrequirements as specified by ISO 14040, ISO 14044, and ISO 14067. There is inherent\nassumptions. We calculate carbon emissions using the 100-year time horizon global warming\npotentials (GWP100) from the IPCC Sixth Assessment Report (AR6), including biogenic carbon.\nOur carbon footprint calculation includes emissions for the following life cycle phases in CO2\nequivalency (CO2e):\nISO 14021.\nproduction, including by transitioning electricity use to 100 percent renewable sources.",
+  "meta": {
+   "chunk_id": "imac-56",
+   "page": 9,
+   "pages": "9",
+   "kind": "row_view",
+   "section": "Definitions",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.10 | Carbon Footprint]\nNote: Percentages may not total 100 due to rounding.\nWe’ve calculated the product carbon footprint for the following configuration.",
+  "meta": {
+   "chunk_id": "imac-57",
+   "page": 10,
+   "pages": "10",
+   "kind": "callout",
+   "section": "Carbon Footprint",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.10 | Carbon Footprint]\nConfiguration iMac (four ports) 512GB iMac (four ports) 512GB 391 kg CO[^2]e\nFootnotes: [^2] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its supp",
+  "meta": {
+   "chunk_id": "imac-58",
+   "page": 10,
+   "pages": "10",
+   "kind": "text",
+   "section": "Carbon Footprint",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.10 | Carbon Footprint]\nGreenhouse gas emissions were calculated using a life cycle assessment (LCA) methodology in accordance with ISO 14040, ISO 14044, and ISO 14067 standards and based on iMac. The LCA boundary for this product includes the physical product and all of its components, packaging, as well as all in-box accessories (such as power cords). Greenhouse gas emissions iMac (two ports) 256GB Total product footprint 346 kg CO[^2]e Apple emissions from utility-purchased electricity (scope 2) 0 kg CO[^2]e Life cycle product emissions (scope 3) 346 kg CO[^2]e • Production 50% • Transportation 5% • Product use 45% • End-of-life processing <1% GHG reductions achieved[^7] ↓>20%\nFootnotes: [^2] We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its supp [^7] Carbon reductions are calculated against a product-specific business-as-usual scenario as modeled by Apple: 1) No use of clean electricity for manufacturing or product use, beyond what is already available on the latest modeled grid (based on regional emissions factors). 2) Apple’s carbon intensity of key materials as of 2015 (our baseline year for our 2030 product carbon neutrality goal). Carbon intensity of materials reflects use of recycled co",
+  "meta": {
+   "chunk_id": "imac-59",
+   "page": 10,
+   "pages": "10",
+   "kind": "text",
+   "section": "Carbon Footprint",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.10 | Carbon Footprint]\nWe model different configurations of our products to show the potential range of carbon emissions. This carbon footprint data is accurate as of launch. There is inherent uncertainty in modeling carbon emissions due primarily to data limitations. For the top component contributors to Apple’s carbon emissions, Apple addresses this uncertainty by developing detailed processbased environmental models with Apple-specific parameters. For the remaining elements of Apple’s carbon footprint, we rely on industry-average data and assumptions. For more information on our product carbon footprint methodology, visit apple.com/ environment/answers.",
+  "meta": {
+   "chunk_id": "imac-60",
+   "page": 10,
+   "pages": "10",
+   "kind": "text",
+   "section": "Carbon Footprint",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.10 | Carbon Footprint | visual rows, ' | ' separates columns]\naccordance with ISO 14040, ISO 14044, and ISO 14067 standards and based on iMac. The LCA\n256GB\nTotal product footprint | 346 kg CO2e\nApple emissions from utility-purchased electricity (scope 2) | 0 kg CO2e\nLife cycle product emissions (scope 3) | 346 kg CO2e\n• Production | 50%\n• Transportation | 5%\n• Product use | 45%\n• End-of-life processing | <1%\nGHG reductions achieved7 | ↓>20%\nNote: Percentages may not total 100 due to rounding.\n512GB\niMac (four ports) 512GB | 391 kg CO2e",
+  "meta": {
+   "chunk_id": "imac-61",
+   "page": 10,
+   "pages": "10",
+   "kind": "row_view",
+   "section": "Carbon Footprint",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.12 | Endnotes]\nTable: Endnotes\n| Mode | Power consumption for iMac |  |  |\n|---|---|---|---|\n|  | 100V | 115V | 230V |\nRow by row:\n(row): Power consumption for iMac = 100V; value = 115V; value = 230V",
+  "meta": {
+   "chunk_id": "imac-62",
+   "page": 12,
+   "pages": "12",
+   "kind": "table",
+   "section": "Endnotes",
+   "bbox": "219.1,264.2,572.4,295.0"
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | p.12 | Endnotes | visual rows, ' | ' separates columns]\nAgency. iMac is tested with the 143W Power Adapter, AC Cable (1m), and DC Cable (2m).\n• Power adapter, no-load: Condition in which the 143W Power Adapter with the AC Cable (1m) and DC Cable (2m)\n• Power adapter efficiency: Average of the 143W Power Adapter with the AC Cable (1m) and DC Cable (2m)\nOff | 0.27W | 0.27W | 0.29W\nSleep | 0.56W | 0.57W | 0.59W\nIdle—Display On | 20.5W | 20.6W | 20.9W\nPower adapter, no load | 0.10W | 0.10W | 0.12W\nPower adapter efficiency | 91.1% | 91.5% | 91.9%",
+  "meta": {
+   "chunk_id": "imac-63",
+   "page": 12,
+   "pages": "12",
+   "kind": "row_view",
+   "section": "Endnotes",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 1]\nProduct recycled or renewable content is the mass of certified recycled material relative to the overall mass of the device, not including packaging or in-box accessories.",
+  "meta": {
+   "chunk_id": "imac-64",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 1",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 2]\nWe estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. This calculation assesses the suppliers for iMac (two ports) 256GB. Included in this number is only low-carbon electricity that Apple or its suppliers have procured as part of Apple’s Supplier Clean Energy Program.",
+  "meta": {
+   "chunk_id": "imac-65",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 2",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 3]\nBreakdown of U.S. retail packaging by weight. Adhesives, inks, and coatings are excluded from our calculations of plastic content and packaging weight.",
+  "meta": {
+   "chunk_id": "imac-66",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 3",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 4]\nFor more information about our work to protect and create responsibly managed forests, please read our Environmental Progress Report.",
+  "meta": {
+   "chunk_id": "imac-67",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 4",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 5]\nApple’s Regulated Substances Specification describes Apple’s restrictions on the use of certain chemical substances in materials in Apple products, accessories, manufacturing processes, and packaging used for shipping products to Apple’s end customers. Restrictions are derived from international laws or directives, regulatory agencies, eco-label requirements, environmental standards, and Apple policies. Every Apple product is free of PVC and phthalates except for AC power cords in India, Thailand (for 2-prong AC power cords), and South Korea, where we continue to seek government approval for our PVC and phthalates replacement",
+  "meta": {
+   "chunk_id": "imac-68",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 5",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 5]\n. Apple products comply with the European Union Directive 2011/65/EU and its amendments, including exemptions for the use of lead such as high-temperature solder. Apple is working to phase out the use of these exempted substances for new products where technically possible.",
+  "meta": {
+   "chunk_id": "imac-69",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 5",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 6]\niMac achieved a Gold rating in the United States and Canada, in accordance with IEEE 1680.1 or UL 110, and is listed as such on the Electronic Product Environmental Assessment Tool (EPEAT) Registry. EPEAT registers computers, displays, and mobile phones based on environmental requirements in these standards. For more information, visit www.epeat.net.",
+  "meta": {
+   "chunk_id": "imac-70",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 6",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 7]\nCarbon reductions are calculated against a product-specific business-as-usual scenario as modeled by Apple: 1) No use of clean electricity for manufacturing or product use, beyond what is already available on the latest modeled grid (based on regional emissions factors). 2) Apple’s carbon intensity of key materials as of 2015 (our baseline year for our 2030 product carbon neutrality goal). Carbon intensity of materials reflects use of recycled content and production technology. 3) Apple’s average mix of transportation modes (air, rail, ocean, ground) by product line across three years (fiscal years 2017 to 2019) to best capture the baseline transportation emissions of our products.",
+  "meta": {
+   "chunk_id": "imac-71",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 7",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 8]\nWe calculate emissions savings from the use of recycled or low-carbon materials in our products by comparing the carbon intensity of key materials today with their 2015 baseline for Apple products or using industry average data. We currently only quantify the carbon savings from the use of recycled aluminum, titanium, stainless steel, lithium, cobalt, tungsten, and gold in select parts for select products. This means the actual emissions avoided from recycled materials are likely larger. We plan to improve our accounting of recycled content over time.",
+  "meta": {
+   "chunk_id": "imac-72",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 8",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 9]\nWe estimate the percentage of electricity-related emissions in our manufacturing that is sourced from clean electricity by attributing to our carbon model clean energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. Included in this number is only clean electricity that Apple or its suppliers have procured as part of Apple’s Supplier Clean Energy Program.",
+  "meta": {
+   "chunk_id": "imac-73",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 9",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 10]\nGreenhouse gas emissions were calculated using a life cycle assessment methodology in accordance with ISO 14040, 14044, and 14067 standards and based on iMac (two ports) with 512GB storage configuration. The life cycle assessment boundary for this product includes the physical product and all of its components, packaging, as well as all in-box accessories.",
+  "meta": {
+   "chunk_id": "imac-74",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 10",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 11]\nRenewable energy emissions are too small to be visible on the chart.",
+  "meta": {
+   "chunk_id": "imac-75",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 11",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 12]\nWe map materials in our supply chain and publish a list of identified tin, tantalum, tungsten, gold (3TG), cobalt, and lithium smelters and refiners in our supply chain. Third-party assessments seek to confirm sourcing practices and are part of our responsible sourcing program. In addition, our efforts consider a broad range of risks, including social, environmental, human rights, and governance risks.",
+  "meta": {
+   "chunk_id": "imac-76",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 12",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 13]\nAll cobalt in the battery claims or references use mass balance allocation.",
+  "meta": {
+   "chunk_id": "imac-77",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 13",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 14]\nRecycled copper in the thermal module applies to iMac (four ports) only.",
+  "meta": {
+   "chunk_id": "imac-78",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 14",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 15]\nChemicals that meet GreenScreen® benchmark 3 or 4 or other equivalent methodologies like U.S. EPA Safer Choice are considered safer and preferred for use. GreenScreen® is a comprehensive hazard assessment tool that evaluates substances against 18 different criteria. For more information, visit www.greenscreenchemicals.org.",
+  "meta": {
+   "chunk_id": "imac-79",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 15",
+   "bbox": ""
+  }
+ },
+ {
+  "text": "[iMac Product Environmental Report | Endnote 16]\nAll established final assembly supplier sites—those that have been Apple suppliers for more than one year— for iMac are third-party verified as Zero Waste by UL LLC (UL 2799 Standard). UL requires at least 90 percent diversion through methods other than waste to energy to achieve Zero Waste to Landfill (Silver 90–94 percent, Gold 95–99 percent, and Platinum 100 percent) designations.",
+  "meta": {
+   "chunk_id": "imac-80",
+   "page": 11,
+   "pages": "11",
+   "kind": "footnote",
+   "section": "Endnote 16",
+   "bbox": ""
+  }
+ }
+]

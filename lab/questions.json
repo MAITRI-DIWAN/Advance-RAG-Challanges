@@ -1,0 +1,28 @@
+[
+  {"id": "gpo-1", "uc": 1, "question": "How many depository libraries did GPO staff visit in FY 2018?",
+   "must": [["166"]]},
+  {"id": "gpo-2", "uc": 1, "question": "What new digital system replaced FDsys and when was it fully deployed?",
+   "must": [["govinfo"], ["2018", "December 2017", "December 2018"]]},
+  {"id": "gpo-3", "uc": 1, "question": "How much did GPO procure in printing and information products in FY 2018 on behalf of federal agencies?",
+   "must": [["375"]]},
+
+  {"id": "gep-1", "uc": 2, "question": "What is the growth outlook for South Asia?",
+   "must": [["6.3"], ["7"]],
+   "must_not": ["Sub-Saharan", "Latin America", "East Asia", "Europe and Central Asia"],
+   "expect_meta": {"region": "South Asia"}},
+  {"id": "gep-2", "uc": 2, "question": "What does Chapter 3 say about sovereign debt?",
+   "must": [["interest rate", "spread", "yield"], ["non-linear", "nonlinear", "higher", "rising"]],
+   "expect_meta": {"chapter": 3}},
+  {"id": "gep-3", "uc": 2, "question": "According to the executive summary, what are the main risks?",
+   "must": [["downside"], ["escalation", "hostilities", "commodity", "energy", "trade"]],
+   "expect_meta": {"h1_key": "executive summary"}},
+
+  {"id": "imac-1", "uc": 3, "question": "How much less energy does iMac use vs ENERGY STAR?",
+   "must": [["58"]]},
+  {"id": "imac-2", "uc": 3, "question": "What is the total carbon footprint, and how much is product use vs manufacturing?",
+   "must": [["346"], ["45"], ["50"]],
+   "expect_any_kind": ["table", "row_view", "chart"]},
+  {"id": "imac-3", "uc": 3, "question": "What is the stand material and its recycled %?",
+   "must": [["aluminum", "aluminium"], ["100"]],
+   "expect_any_kind": ["callout", "table", "row_view", "chart"]}
+]
